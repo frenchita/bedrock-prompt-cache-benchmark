@@ -1,0 +1,9 @@
+{
+  "name": "bedrock-prompt-cache-benchmark",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node --env-file=.env benchmark.mjs" },
+  "dependencies": { "@aws-sdk/client-bedrock-runtime": "^3.900.0" }
+}
